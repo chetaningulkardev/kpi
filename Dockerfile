@@ -21,7 +21,7 @@ RUN npm run build -- --configuration production
 # ---------------------------------------------------------------------------
 # Stage 2 — Spring Boot backend
 # ---------------------------------------------------------------------------
-FROM maven:3.9-eclipse-temurin-26 AS backend
+FROM maven:3.10.0-eclipse-temurin-27 AS backend
 
 WORKDIR /build
 
